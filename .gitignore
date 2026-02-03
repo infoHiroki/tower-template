@@ -1,0 +1,23 @@
+# 日記（プライベートな内容）
+diary/20*/
+
+# 認証情報
+.credentials/
+*.json
+!package.json
+!*.code-workspace
+
+# MCP設定（各自で設定）
+.mcp.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# エディタ
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+!.vscode/settings.json

@@ -1,0 +1,24 @@
+{
+  "folders": [
+    {
+      "name": "tower",
+      "path": "${workspaceFolder}/.."
+    },
+    {
+      "name": "project-a",
+      "path": "${workspaceFolder}/../../project-a"
+    },
+    {
+      "name": "project-b",
+      "path": "${workspaceFolder}/../../project-b"
+    }
+  ],
+  "settings": {
+    "files.exclude": {
+      "**/.git": true,
+      "**/.DS_Store": true,
+      "**/node_modules": true
+    },
+    "editor.formatOnSave": true
+  }
+}
