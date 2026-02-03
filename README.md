@@ -46,14 +46,10 @@ Claude Codeが：
 tower/
 ├── CLAUDE.md              # AIへの指示書（これがすべて）
 ├── README.md              # このファイル
-├── diary/
-│   ├── template.md        # 初日用テンプレート（参考用）
-│   └── 2026/
-│       └── 02-03.md       # 日記ファイル
-├── scripts/
-│   └── sync-repos.clj     # ワークスペース同期（おまけ）
-└── workspaces/
-    └── *.code-workspace
+└── diary/
+    ├── template.md        # 初日用テンプレート（参考用）
+    └── 2026/
+        └── 02-03.md       # 日記ファイル
 ```
 
 ## 🎤 使い方
@@ -113,19 +109,10 @@ Claude Codeに喋りかける：
 
 Claude Codeに「このルール追加して」と言えば更新してくれる。**設定すらAIが管理。** 🧠
 
-## 🔌 オプション
-
-### MCP連携
+## 🔌 オプション：MCP連携
 
 - **google-calendar** → 今日の予定を自動挿入
 - **github** → コミット履歴を自動ログ
-
-### ワークスペース同期（Babashka）
-
-```bash
-brew install borkdude/brew/babashka
-bb scripts/sync-repos.clj
-```
 
 ## 📝 ライセンス
 
